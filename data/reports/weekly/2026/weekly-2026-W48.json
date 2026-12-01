@@ -1,0 +1,182 @@
+{
+  "period": "week",
+  "slug": "weekly-2026-W48",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "days_covered": 6,
+  "days_expected": 7,
+  "missing_days": [
+    "2026-11-28"
+  ],
+  "new_papers": 2226,
+  "runs_total": 12,
+  "top_hits": [
+    {
+      "id": "arXiv:2611.25509",
+      "title": "LingSante MedGuard Technical Report",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2611.27112",
+      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+      "days": 1,
+      "groups": [
+        "agent"
+      ]
+    },
+    {
+      "id": "arXiv:2611.27376",
+      "title": "Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2611.27443",
+      "title": "Learning When to Ask: Advisor-Aware Post-Training for SLM Agents",
+      "days": 1,
+      "groups": [
+        "agent",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2611.27973",
+      "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2611.28445",
+      "title": "Muted Distillation: Sealing Reasoning from Teacher Unlocks Token-Efficient Agents",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2611.28522",
+      "title": "DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "model-architecture"
+      ]
+    },
+    {
+      "id": "arXiv:2611.28603",
+      "title": "Bridging Teacher-Student Capability Gaps with Recurrent Computation",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2611.28607",
+      "title": "BitShare: Sensitivity-Aware Binning and Bit Sharing for Compacting LLM Weight Storage",
+      "days": 1,
+      "groups": [
+        "ai-infra",
+        "llm-inference"
+      ]
+    },
+    {
+      "id": "arXiv:2611.28612",
+      "title": "Reducing Permutation Sensitivity in Multimodal Large Language Models via Shared Positions and Attention-Only Distillation",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "multimodal",
+        "training-alignment"
+      ]
+    }
+  ],
+  "graded_total": 5,
+  "graded_by_tier": {
+    "Tier 2": 1,
+    "Tier 3": 4
+  },
+  "deep_analyzed_total": 3,
+  "deep_analyses": [
+    {
+      "id": "arXiv:2611.26358",
+      "title": "Beam Model Technical Report",
+      "date": "2026-11-23",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "model-architecture",
+          "training-alignment",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2611.23388",
+      "title": "QDA: Closed-Loop LLM Quantization Design with Agents",
+      "date": "2026-11-26",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "model-architecture",
+          "training-alignment",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2611.22215",
+      "title": "Communicate the Change: Efficient Expert Parallelism via Activation Compression",
+      "date": "2026-11-29",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "ai-infra",
+          "model-architecture",
+          "training-alignment"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    }
+  ],
+  "cost_total": 0.3434,
+  "cost_days": 6,
+  "cost_peak_day": "2026-11-26",
+  "cost_peak_cny": 0.1469,
+  "anomaly_days": [],
+  "predictions_hit": 13,
+  "predictions_miss": 0,
+  "degraded_days": {},
+  "notes": []
+}
