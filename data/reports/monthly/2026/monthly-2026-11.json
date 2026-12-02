@@ -1,0 +1,366 @@
+{
+  "period": "month",
+  "slug": "monthly-2026-11",
+  "start": "2026-11-01",
+  "end": "2026-11-30",
+  "days_covered": 29,
+  "days_expected": 30,
+  "missing_days": [
+    "2026-11-28"
+  ],
+  "new_papers": 9622,
+  "runs_total": 58,
+  "top_hits": [
+    {
+      "id": "arXiv:2603.27343",
+      "title": "WMIP: A Working-Memory-Inspired Programmable Probe of Cumulative State Tracking in Large Language Models",
+      "days": 1,
+      "groups": [
+        "agent"
+      ]
+    },
+    {
+      "id": "arXiv:2608.22237",
+      "title": "Read Less, Solve More: Token-Efficient Sparse Reading of External Content for AI Agents",
+      "days": 1,
+      "groups": [
+        "agent"
+      ]
+    },
+    {
+      "id": "arXiv:2610.35850",
+      "title": "OSWAM: An Effective World Action Model with One-Step Action Generation",
+      "days": 1,
+      "groups": [
+        "efficient-inference",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "arXiv:2610.41037",
+      "title": "WebOverlay: High-Throughput Vision-Only Distillation for Extreme Aspect-Ratio Web Overlay Detection",
+      "days": 1,
+      "groups": [
+        "efficient-inference",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "arXiv:2610.41162",
+      "title": "FrontierMat: Benchmarking Language Models at the Frontier of Materials R&D",
+      "days": 1,
+      "groups": [
+        "efficient-inference",
+        "eval-benchmark",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "arXiv:2610.41177",
+      "title": "TraceSpec: Understanding and Improving Speculative Decoding for LLM Agents",
+      "days": 1,
+      "groups": [
+        "efficient-inference",
+        "eval-benchmark"
+      ]
+    },
+    {
+      "id": "arXiv:2610.41307",
+      "title": "Erase the Injected Region: Multimodal Prompt-Injection Defense with On-Policy Self-Distillation",
+      "days": 1,
+      "groups": [
+        "efficient-inference",
+        "eval-benchmark",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "arXiv:2610.41358",
+      "title": "Do Transaction Prices Reflect Visual Preference? A Diagnostic Study with Multimodal Language Models",
+      "days": 1,
+      "groups": [
+        "eval-benchmark",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "arXiv:2610.41366",
+      "title": "What We Keep of What We Forget: Replacement Operators and Routing Semantics in Training-Free MoE Expert Pruning",
+      "days": 1,
+      "groups": [
+        "efficient-inference",
+        "eval-benchmark"
+      ]
+    },
+    {
+      "id": "arXiv:2610.41399",
+      "title": "scAnyOmics: Foundation-Model Distillation for Any-to-Any Completion of Multi-omics Virtual Cells",
+      "days": 1,
+      "groups": [
+        "efficient-inference",
+        "eval-benchmark",
+        "multimodal"
+      ]
+    }
+  ],
+  "graded_total": 37,
+  "graded_by_tier": {
+    "Tier 2": 2,
+    "Tier 3": 35
+  },
+  "deep_analyzed_total": 19,
+  "deep_analyses": [
+    {
+      "id": "arXiv:2610.01352",
+      "title": "MMVistaReason: Toward Open-Data and Post-Training Recipes for Multimodal Reasoning",
+      "date": "2026-11-02",
+      "reason": null
+    },
+    {
+      "id": "arXiv:2610.33650",
+      "title": "TAD: Distilling Vision-Language-Action Policies from Teacher Trajectories Alone",
+      "date": "2026-11-02",
+      "reason": null
+    },
+    {
+      "id": "arXiv:2610.36729",
+      "title": "Hy-Nomas: Towards Free-form Interactive World Generation",
+      "date": "2026-11-02",
+      "reason": null
+    },
+    {
+      "id": "arXiv:2610.40432",
+      "title": "Soil Moisture Estimation in Precision Agriculture: A Knowledge Distillation Approach",
+      "date": "2026-11-02",
+      "reason": null
+    },
+    {
+      "id": "arXiv:2610.38095",
+      "title": "Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI",
+      "date": "2026-11-02",
+      "reason": null
+    },
+    {
+      "id": "arXiv:2611.07541",
+      "title": "CST-Bench: Benchmarking Counterfactual Spatial Transition Reasoning with Causal Transition On-Policy Self-Distillation",
+      "date": "2026-11-09",
+      "reason": null
+    },
+    {
+      "id": "arXiv:2611.07392",
+      "title": "WeLM-Image: A Unified Image Generation Model towards Visual Intelligence",
+      "date": "2026-11-10",
+      "reason": null
+    },
+    {
+      "id": "arXiv:2611.12426",
+      "title": "dNaViT: Discrete Codes are General-Purpose Visual Representations",
+      "date": "2026-11-11",
+      "reason": null
+    },
+    {
+      "id": "arXiv:2611.11533",
+      "title": "Ostinato: Fast CPU-GPU MoE Inference for Local Agents via Resident Experts in Every Forward Pass",
+      "date": "2026-11-12",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "ai-infra",
+          "model-architecture",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-v4-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2610.40305",
+      "title": "Rimuru: Unified Memory Management for Modern LLM Serving via Elastic Expert Offloading",
+      "date": "2026-11-13",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "ai-infra",
+          "model-architecture",
+          "training-alignment"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2610.36848",
+      "title": "Evolving Agent Teams",
+      "date": "2026-11-16",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "ai-infra",
+          "model-architecture",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2611.18397",
+      "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+      "date": "2026-11-17",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "ai-infra",
+          "training-alignment",
+          "agent",
+          "multimodal"
+        ],
+        "score": 4.2,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2610.35303",
+      "title": "InterQ-RL: Interaction-Aware Correction of Execution Mismatch in Quantized Agentic RL",
+      "date": "2026-11-18",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "model-architecture",
+          "training-alignment",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2611.22115",
+      "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
+      "date": "2026-11-19",
+      "reason": {
+        "channel": "A2_heat",
+        "groups": [],
+        "score": 0.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:1810.04805",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "date": "2026-11-20",
+      "reason": {
+        "channel": "B_tier1",
+        "groups": [],
+        "score": 0.0,
+        "tier": 1,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2611.26358",
+      "title": "Beam Model Technical Report",
+      "date": "2026-11-23",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "model-architecture",
+          "training-alignment",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2611.23388",
+      "title": "QDA: Closed-Loop LLM Quantization Design with Agents",
+      "date": "2026-11-26",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "model-architecture",
+          "training-alignment",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2611.22215",
+      "title": "Communicate the Change: Efficient Expert Parallelism via Activation Compression",
+      "date": "2026-11-29",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "ai-infra",
+          "model-architecture",
+          "training-alignment"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2611.14848",
+      "title": "Tideway: Phase-Aware Tiered Memory Management for MoE Inference on Consumer Devices",
+      "date": "2026-11-30",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "ai-infra",
+          "model-architecture",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    }
+  ],
+  "cost_total": 2.5416,
+  "cost_days": 29,
+  "cost_peak_day": "2026-11-02",
+  "cost_peak_cny": 0.3108,
+  "anomaly_days": [
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-10"
+  ],
+  "predictions_hit": 14,
+  "predictions_miss": 0,
+  "degraded_days": {
+    "arxiv_partial": 2
+  },
+  "notes": []
+}
