@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-02",
+  "schema_version": 1,
+  "total_papers": 15019,
+  "new_today": 45,
+  "watchlist_hits": [
+    {
+      "id": "arXiv:2611.40952",
+      "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
+      "score": 3.2,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2611.40408",
+      "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2611.41446",
+      "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
+      "score": 2.2,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2611.38800",
+      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+      "score": 2.2,
+      "groups": [
+        "training-alignment",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2611.37943",
+      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "score": 2.2,
+      "groups": [
+        "training-alignment",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2611.41434",
+      "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+      "score": 2.0,
+      "groups": [
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2611.41224",
+      "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+      "score": 2.0,
+      "groups": [
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2611.41846",
+      "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+      "score": 2.0,
+      "groups": [
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2611.39694",
+      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+      "score": 2.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2611.40926",
+      "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+      "score": 1.2,
+      "groups": [
+        "model-architecture",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    }
+  ],
+  "deep_analyzed": [],
+  "new_graded": [],
+  "predictions_verified": [],
+  "predictions_due": [],
+  "predictions_new": [],
+  "opinions_total": 0,
+  "runs": [
+    {
+      "run_id": "70a8bdd52c60",
+      "mode": "fast",
+      "source": null,
+      "fetched": 222,
+      "new": 45,
+      "degraded": [
+        "RuntimeError: arXiv HTTP 403（day=2026-12-02）（2026-12-02 · https://export.arxiv.org/api/query · read_timeout=60.0s）"
+      ]
+    },
+    {
+      "run_id": "47038df048ab",
+      "mode": "fast",
+      "source": null,
+      "fetched": 0,
+      "new": 0,
+      "degraded": [
+        "RuntimeError: arXiv HTTP 403（id_list=49 项）：<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden（source=classics · days"
+      ]
+    }
+  ],
+  "degraded": {
+    "arxiv": "RuntimeError: arXiv HTTP 403（day=2026-12-02）（2026-12-02 · https://export.arxiv.org/api/query · read_timeout=60.0s）",
+    "classics": "RuntimeError: arXiv HTTP 403（id_list=49 项）：<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden（source=classics · days"
+  },
+  "cost_cny": 0.0,
+  "cost_anomalies": []
+}
