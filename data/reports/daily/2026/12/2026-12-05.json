@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-05",
+  "schema_version": 1,
+  "total_papers": 17330,
+  "new_today": 2311,
+  "watchlist_hits": [
+    {
+      "id": "arXiv:2612.05815",
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "score": 4.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra",
+        "model-architecture",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.04403",
+      "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+      "score": 4.0,
+      "groups": [
+        "ai-infra",
+        "model-architecture",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.05507",
+      "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.03021",
+      "title": "Multi-Signal Internal-State Online Quality Monitoring for LLM Serving",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.02954",
+      "title": "Beyond Routing Flips: Asymmetric Silencing, Phase Bifurcation, and Bitwise-Exact Diagnosis of MoE Reinforcement Learning",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.02354",
+      "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+      "score": 3.0,
+      "groups": [
+        "model-architecture",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.01725",
+      "title": "Emotion-Disentangled Memory Management Framework for LLM Agents",
+      "score": 3.0,
+      "groups": [
+        "ai-infra",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.00550",
+      "title": "Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2611.40914",
+      "title": "Access Control for Agentic AI: From Permissions to Effects",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2611.40469",
+      "title": "KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    }
+  ],
+  "deep_analyzed": [
+    {
+      "id": "arXiv:2612.05815",
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "score": 0.0,
+      "groups": [],
+      "tier": null,
+      "selection_reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "ai-infra",
+          "model-architecture",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      },
+      "grade_reason": null
+    }
+  ],
+  "new_graded": [
+    {
+      "id": "arXiv:2611.16422",
+      "title": "BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU",
+      "score": 0.0,
+      "groups": [],
+      "tier": 2,
+      "selection_reason": null,
+      "grade_reason": "被引 3 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.16981",
+      "title": "Compiling Known Rules into Compact Neural Agents: Weight-Space Programming on Unseen Games",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 4 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.36154",
+      "title": "Quantifying Human-AI Synergy",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 10 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.16612",
+      "title": "Unibuc - NLP at \"Voight-Kampff\" Generative AI Detection PAN 2025",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 5 ≥ 3"
+    }
+  ],
+  "predictions_verified": [],
+  "predictions_due": [],
+  "predictions_new": [],
+  "opinions_total": 0,
+  "runs": [
+    {
+      "run_id": "8dcb4f9216ed",
+      "mode": "fast",
+      "source": null,
+      "fetched": 2505,
+      "new": 2311,
+      "degraded": []
+    },
+    {
+      "run_id": "01bc8d02885e",
+      "mode": "fast",
+      "source": null,
+      "fetched": 49,
+      "new": 0,
+      "degraded": []
+    }
+  ],
+  "degraded": {},
+  "cost_cny": 0.1534,
+  "cost_anomalies": []
+}
