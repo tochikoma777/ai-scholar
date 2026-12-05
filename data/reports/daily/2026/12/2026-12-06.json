@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-06",
+  "schema_version": 1,
+  "total_papers": 17331,
+  "new_today": 1,
+  "watchlist_hits": [
+    {
+      "id": "arXiv:2611.33145",
+      "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+      "score": 1.2,
+      "groups": [
+        "training-alignment",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    }
+  ],
+  "deep_analyzed": [
+    {
+      "id": "arXiv:2611.41659",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "score": 0.0,
+      "groups": [],
+      "tier": null,
+      "selection_reason": {
+        "channel": "A2_heat",
+        "groups": [],
+        "score": 0.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      },
+      "grade_reason": null
+    }
+  ],
+  "new_graded": [
+    {
+      "id": "arXiv:2611.14654",
+      "title": "Cleaning an Agent's History Hurts When the World Still Holds the Error",
+      "score": 0.0,
+      "groups": [],
+      "tier": 2,
+      "selection_reason": null,
+      "grade_reason": "被引 3 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.18553",
+      "title": "WeightBench: Evaluating Language Models as Weight-Space Programmers",
+      "score": 0.0,
+      "groups": [],
+      "tier": 2,
+      "selection_reason": null,
+      "grade_reason": "被引 9 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.39690",
+      "title": "Boosting Knowledge Diversity, Accuracy, and Stability via Tri-Enhanced Distillation for Domain Continual Medical Image Segmentation",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 24 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.18562",
+      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 11 ≥ 3"
+    }
+  ],
+  "predictions_verified": [],
+  "predictions_due": [],
+  "predictions_new": [],
+  "opinions_total": 0,
+  "runs": [
+    {
+      "run_id": "8147efe4d4ca",
+      "mode": "fast",
+      "source": null,
+      "fetched": 2217,
+      "new": 1,
+      "degraded": []
+    },
+    {
+      "run_id": "3113f753a0b1",
+      "mode": "fast",
+      "source": null,
+      "fetched": 49,
+      "new": 0,
+      "degraded": []
+    }
+  ],
+  "degraded": {},
+  "cost_cny": 0.1604,
+  "cost_anomalies": []
+}
