@@ -1,0 +1,205 @@
+{
+  "period": "week",
+  "slug": "weekly-2026-W49",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "days_covered": 5,
+  "days_expected": 7,
+  "missing_days": [
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "new_papers": 3123,
+  "runs_total": 10,
+  "top_hits": [
+    {
+      "id": "arXiv:2611.33145",
+      "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+      "days": 1,
+      "groups": [
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2611.34750",
+      "title": "SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator",
+      "days": 1,
+      "groups": [
+        "agent",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "arXiv:2611.35460",
+      "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2611.35764",
+      "title": "RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2611.36517",
+      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+      "days": 1,
+      "groups": [
+        "agent",
+        "ai-infra",
+        "llm-inference",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "arXiv:2611.36706",
+      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "days": 1,
+      "groups": [
+        "agent",
+        "ai-infra",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2611.36893",
+      "title": "WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference",
+        "model-architecture"
+      ]
+    },
+    {
+      "id": "arXiv:2611.37129",
+      "title": "EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "arXiv:2611.37223",
+      "title": "PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2611.37375",
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "days": 1,
+      "groups": [
+        "agent",
+        "multimodal",
+        "training-alignment"
+      ]
+    }
+  ],
+  "graded_total": 11,
+  "graded_by_tier": {
+    "Tier 2": 3,
+    "Tier 3": 8
+  },
+  "deep_analyzed_total": 4,
+  "deep_analyses": [
+    {
+      "id": "arXiv:2611.14848",
+      "title": "Tideway: Phase-Aware Tiered Memory Management for MoE Inference on Consumer Devices",
+      "date": "2026-11-30",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "ai-infra",
+          "model-architecture",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2611.37849",
+      "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
+      "date": "2026-12-01",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "training-alignment",
+          "agent",
+          "multimodal"
+        ],
+        "score": 3.2,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2612.05815",
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "date": "2026-12-05",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "ai-infra",
+          "model-architecture",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2611.41659",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "date": "2026-12-06",
+      "reason": {
+        "channel": "A2_heat",
+        "groups": [],
+        "score": 0.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    }
+  ],
+  "cost_total": 0.561,
+  "cost_days": 5,
+  "cost_peak_day": "2026-12-06",
+  "cost_peak_cny": 0.1604,
+  "anomaly_days": [
+    "2026-12-01"
+  ],
+  "predictions_hit": 1,
+  "predictions_miss": 0,
+  "degraded_days": {
+    "arxiv": 1,
+    "classics": 1
+  },
+  "notes": []
+}
