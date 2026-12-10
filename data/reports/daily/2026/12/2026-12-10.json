@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-10",
+  "schema_version": 1,
+  "total_papers": 19272,
+  "new_today": 1525,
+  "watchlist_hits": [
+    {
+      "id": "arXiv:2612.11484",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "score": 3.2,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.11071",
+      "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+      "score": 3.2,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.13627",
+      "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.12969",
+      "title": "SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.11878",
+      "title": "PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.11425",
+      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.11204",
+      "title": "Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.10513",
+      "title": "LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra",
+        "model-architecture"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.10105",
+      "title": "GALA: Global Amortized Latent Attention for KV Cache Compression",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.09588",
+      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    }
+  ],
+  "deep_analyzed": [],
+  "new_graded": [],
+  "predictions_verified": [],
+  "predictions_due": [],
+  "predictions_new": [],
+  "opinions_total": 0,
+  "runs": [
+    {
+      "run_id": "3b2ee894e89c",
+      "mode": "fast",
+      "source": null,
+      "fetched": 2053,
+      "new": 1525,
+      "degraded": [
+        "RuntimeError: arXiv HTTP 429（day=2026-12-10）（2026-12-10 · https://export.arxiv.org/api/query · read_timeout=60.0s）"
+      ]
+    },
+    {
+      "run_id": "336e649403e6",
+      "mode": "fast",
+      "source": null,
+      "fetched": 49,
+      "new": 0,
+      "degraded": []
+    }
+  ],
+  "degraded": {
+    "arxiv_partial": "RuntimeError: arXiv HTTP 429（day=2026-12-10）（2026-12-10 · https://export.arxiv.org/api/query · read_timeout=60.0s）"
+  },
+  "cost_cny": 0.0,
+  "cost_anomalies": []
+}
