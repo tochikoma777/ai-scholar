@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-12",
+  "schema_version": 1,
+  "total_papers": 20193,
+  "new_today": 212,
+  "watchlist_hits": [
+    {
+      "id": "arXiv:2612.16321",
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "score": 3.2,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17241",
+      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17179",
+      "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.16993",
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.16914",
+      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.16864",
+      "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+      "score": 3.0,
+      "groups": [
+        "model-architecture",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17344",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "score": 2.2,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "score": 2.2,
+      "groups": [
+        "training-alignment",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "score": 2.2,
+      "groups": [
+        "llm-inference",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.16918",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "score": 2.2,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    }
+  ],
+  "deep_analyzed": [
+    {
+      "id": "arXiv:2612.16318",
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "score": 0.0,
+      "groups": [],
+      "tier": null,
+      "selection_reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "model-architecture",
+          "training-alignment",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      },
+      "grade_reason": null
+    }
+  ],
+  "new_graded": [
+    {
+      "id": "arXiv:2611.19292",
+      "title": "Zero-Shot Weight-Space Programming for Prediction and Classification of Target Variables in Structured Datasets",
+      "score": 0.0,
+      "groups": [],
+      "tier": 2,
+      "selection_reason": null,
+      "grade_reason": "被引 3 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.19649",
+      "title": "LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 3 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.18856",
+      "title": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 5 ≥ 3"
+    },
+    {
+      "id": "arXiv:2612.16831",
+      "title": "Strategic Games and Algorithmic Secrecy",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 10 ≥ 3"
+    }
+  ],
+  "predictions_verified": [],
+  "predictions_due": [],
+  "predictions_new": [],
+  "opinions_total": 0,
+  "runs": [
+    {
+      "run_id": "e1f6ea9135ce",
+      "mode": "fast",
+      "source": null,
+      "fetched": 2266,
+      "new": 212,
+      "degraded": []
+    },
+    {
+      "run_id": "8343fe927a39",
+      "mode": "fast",
+      "source": null,
+      "fetched": 49,
+      "new": 0,
+      "degraded": []
+    }
+  ],
+  "degraded": {},
+  "cost_cny": 0.1577,
+  "cost_anomalies": []
+}
