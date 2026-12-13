@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-13",
+  "schema_version": 1,
+  "total_papers": 20193,
+  "new_today": 0,
+  "watchlist_hits": [],
+  "deep_analyzed": [
+    {
+      "id": "arXiv:2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "score": 0.0,
+      "groups": [],
+      "tier": null,
+      "selection_reason": {
+        "channel": "A2_heat",
+        "groups": [],
+        "score": 0.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      },
+      "grade_reason": null
+    }
+  ],
+  "new_graded": [
+    {
+      "id": "arXiv:2611.24778",
+      "title": "Counterfactual World Models: JEPAs That Reason About \"What If\"",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 9 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.21950",
+      "title": "DiscoveryAgent: A Framework for Scientist-centric Agentic AI",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 3 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.21885",
+      "title": "Language Models Can Rewrite Their Own Weights",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 9 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.20992",
+      "title": "MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 3 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.21791",
+      "title": "Regularized Score Centering",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 4 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.22055",
+      "title": "Weight-Space Programming Doesn't Need Transformers",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 6 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.21958",
+      "title": "Weight-space programming for tractor guidance controller: large language models natively write neural network weights that steer a real tractor",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 5 ≥ 3"
+    },
+    {
+      "id": "arXiv:2611.23144",
+      "title": "π^4: A Foundation Model for 4D Scene Geometry and Motion",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 6 ≥ 3"
+    }
+  ],
+  "predictions_verified": [],
+  "predictions_due": [],
+  "predictions_new": [],
+  "opinions_total": 0,
+  "runs": [
+    {
+      "run_id": "30b74010d79f",
+      "mode": "fast",
+      "source": null,
+      "fetched": 2042,
+      "new": 0,
+      "degraded": []
+    },
+    {
+      "run_id": "c3be6106b8d1",
+      "mode": "fast",
+      "source": null,
+      "fetched": 49,
+      "new": 0,
+      "degraded": []
+    }
+  ],
+  "degraded": {},
+  "cost_cny": 0.1802,
+  "cost_anomalies": []
+}
