@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-14",
+  "schema_version": 1,
+  "total_papers": 20326,
+  "new_today": 133,
+  "watchlist_hits": [
+    {
+      "id": "arXiv:2612.17597",
+      "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17570",
+      "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17562",
+      "title": "Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra",
+        "model-architecture"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17862",
+      "title": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
+      "score": 2.2,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17952",
+      "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+      "score": 2.0,
+      "groups": [
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17933",
+      "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+      "score": 2.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17860",
+      "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+      "score": 2.0,
+      "groups": [
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17776",
+      "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+      "score": 2.0,
+      "groups": [
+        "llm-inference",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17739",
+      "title": "Reducing Verification and Drafting Costs in Lossless Speculative Decoding",
+      "score": 2.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.17722",
+      "title": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
+      "score": 2.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    }
+  ],
+  "deep_analyzed": [],
+  "new_graded": [],
+  "predictions_verified": [],
+  "predictions_due": [],
+  "predictions_new": [],
+  "opinions_total": 0,
+  "runs": [
+    {
+      "run_id": "afbb4811f29f",
+      "mode": "fast",
+      "source": null,
+      "fetched": 751,
+      "new": 133,
+      "degraded": [
+        "RuntimeError: arXiv HTTP 429（day=2026-12-09）（2026-12-09 · https://export.arxiv.org/api/query · read_timeout=60.0s）；RuntimeError: arXiv HTTP 429（day=2026-12-08）（2026-12-08 · https://export.arxiv.org/api/query · read_timeout=60.0s）"
+      ]
+    },
+    {
+      "run_id": "d26177513091",
+      "mode": "fast",
+      "source": null,
+      "fetched": 49,
+      "new": 0,
+      "degraded": []
+    }
+  ],
+  "degraded": {
+    "arxiv_partial": "RuntimeError: arXiv HTTP 429（day=2026-12-09）（2026-12-09 · https://export.arxiv.org/api/query · read_timeout=60.0s）；RuntimeError: arXiv HTTP 429（day=2026-12-08）（2026-12-08 · https://export.arxiv.org/api/query · read_timeout=60.0s）"
+  },
+  "cost_cny": 0.0,
+  "cost_anomalies": []
+}
