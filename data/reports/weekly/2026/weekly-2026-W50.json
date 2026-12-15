@@ -1,0 +1,197 @@
+{
+  "period": "week",
+  "slug": "weekly-2026-W50",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "days_covered": 6,
+  "days_expected": 7,
+  "missing_days": [
+    "2026-12-09"
+  ],
+  "new_papers": 2862,
+  "runs_total": 12,
+  "top_hits": [
+    {
+      "id": "arXiv:2612.01730",
+      "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.06392",
+      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "days": 1,
+      "groups": [
+        "agent",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.06802",
+      "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.06841",
+      "title": "CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.07000",
+      "title": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "arXiv:2612.07622",
+      "title": "Flow Equivariant State Space Model",
+      "days": 1,
+      "groups": [
+        "model-architecture",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.07676",
+      "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.07712",
+      "title": "When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.07822",
+      "title": "A Successor-Measure-Based Framework for Unsupervised RL",
+      "days": 1,
+      "groups": [
+        "agent",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.07885",
+      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference"
+      ]
+    }
+  ],
+  "graded_total": 19,
+  "graded_by_tier": {
+    "Tier 2": 1,
+    "Tier 3": 18
+  },
+  "deep_analyzed_total": 4,
+  "deep_analyses": [
+    {
+      "id": "arXiv:2612.04403",
+      "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+      "date": "2026-12-07",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "ai-infra",
+          "model-architecture",
+          "training-alignment",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2611.40952",
+      "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
+      "date": "2026-12-08",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "training-alignment",
+          "agent",
+          "multimodal"
+        ],
+        "score": 3.2,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2612.16318",
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "date": "2026-12-12",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "model-architecture",
+          "training-alignment",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "date": "2026-12-13",
+      "reason": {
+        "channel": "A2_heat",
+        "groups": [],
+        "score": 0.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    }
+  ],
+  "cost_total": 0.6378,
+  "cost_days": 6,
+  "cost_peak_day": "2026-12-13",
+  "cost_peak_cny": 0.1802,
+  "anomaly_days": [],
+  "predictions_hit": 0,
+  "predictions_miss": 0,
+  "degraded_days": {
+    "arxiv_partial": 1
+  },
+  "notes": []
+}
