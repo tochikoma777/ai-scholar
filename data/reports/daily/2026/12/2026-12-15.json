@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-15",
+  "schema_version": 1,
+  "total_papers": 21513,
+  "new_today": 1187,
+  "watchlist_hits": [
+    {
+      "id": "arXiv:2612.22025",
+      "title": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+      "score": 4.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.18215",
+      "title": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design",
+      "score": 4.0,
+      "groups": [
+        "ai-infra",
+        "model-architecture",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.21671",
+      "title": "M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models",
+      "score": 3.2,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.22791",
+      "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.22688",
+      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra",
+        "model-architecture"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.22004",
+      "title": "Same Function, Different Edits: Gauge-Invariant Model Editing for SwiGLU Language Models",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra",
+        "training-alignment"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.21664",
+      "title": "Fish Audio Realtime1-Mini Technical Report",
+      "score": 3.0,
+      "groups": [
+        "model-architecture",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.20313",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.19754",
+      "title": "When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.19734",
+      "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    }
+  ],
+  "deep_analyzed": [],
+  "new_graded": [],
+  "predictions_verified": [],
+  "predictions_due": [],
+  "predictions_new": [],
+  "opinions_total": 0,
+  "runs": [
+    {
+      "run_id": "816f943ff56f",
+      "mode": "fast",
+      "source": null,
+      "fetched": 2351,
+      "new": 1187,
+      "degraded": []
+    },
+    {
+      "run_id": "3409ac9afb04",
+      "mode": "fast",
+      "source": null,
+      "fetched": 49,
+      "new": 0,
+      "degraded": []
+    }
+  ],
+  "degraded": {},
+  "cost_cny": 0.0,
+  "cost_anomalies": []
+}
