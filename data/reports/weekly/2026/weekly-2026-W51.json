@@ -1,0 +1,193 @@
+{
+  "period": "week",
+  "slug": "weekly-2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "days_covered": 7,
+  "days_expected": 7,
+  "missing_days": [],
+  "new_papers": 2809,
+  "runs_total": 16,
+  "top_hits": [
+    {
+      "id": "arXiv:2612.13532",
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "days": 1,
+      "groups": [
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.17562",
+      "title": "Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement",
+      "days": 1,
+      "groups": [
+        "ai-infra",
+        "llm-inference",
+        "model-architecture"
+      ]
+    },
+    {
+      "id": "arXiv:2612.17570",
+      "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference",
+        "model-architecture"
+      ]
+    },
+    {
+      "id": "arXiv:2612.17597",
+      "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.17722",
+      "title": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.17739",
+      "title": "Reducing Verification and Drafting Costs in Lossless Speculative Decoding",
+      "days": 1,
+      "groups": [
+        "ai-infra",
+        "llm-inference"
+      ]
+    },
+    {
+      "id": "arXiv:2612.17776",
+      "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference"
+      ]
+    },
+    {
+      "id": "arXiv:2612.17860",
+      "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+      "days": 1,
+      "groups": [
+        "agent",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.17862",
+      "title": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.17933",
+      "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "training-alignment"
+      ]
+    }
+  ],
+  "graded_total": 38,
+  "graded_by_tier": {
+    "Tier 2": 9,
+    "Tier 3": 29
+  },
+  "deep_analyzed_total": 4,
+  "deep_analyses": [
+    {
+      "id": "arXiv:2612.22935",
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "date": "2026-12-16",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "ai-infra",
+          "model-architecture",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2612.22025",
+      "title": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+      "date": "2026-12-17",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "model-architecture",
+          "training-alignment",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2612.18215",
+      "title": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design",
+      "date": "2026-12-18",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "ai-infra",
+          "model-architecture",
+          "training-alignment",
+          "agent"
+        ],
+        "score": 4.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2612.25958",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "date": "2026-12-19",
+      "reason": {
+        "channel": "A2_heat",
+        "groups": [],
+        "score": 0.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    }
+  ],
+  "cost_total": 0.8528,
+  "cost_days": 7,
+  "cost_peak_day": "2026-12-19",
+  "cost_peak_cny": 0.277,
+  "anomaly_days": [],
+  "predictions_hit": 1,
+  "predictions_miss": 0,
+  "degraded_days": {
+    "arxiv_partial": 1
+  },
+  "notes": []
+}
