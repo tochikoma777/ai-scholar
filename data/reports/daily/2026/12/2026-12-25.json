@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-25",
+  "schema_version": 1,
+  "total_papers": 25495,
+  "new_today": 488,
+  "watchlist_hits": [
+    {
+      "id": "arXiv:2612.39343",
+      "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+      "score": 4.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.38596",
+      "title": "KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration",
+      "score": 4.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra",
+        "model-architecture",
+        "training-alignment"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.39625",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "score": 3.2,
+      "groups": [
+        "model-architecture",
+        "training-alignment",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.39059",
+      "title": "Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.38896",
+      "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.38243",
+      "title": "DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra",
+        "model-architecture"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.38204",
+      "title": "Self-Taught Policy Improvement for Vision-Language Game Agents",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.39124",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "score": 2.2,
+      "groups": [
+        "training-alignment",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.39056",
+      "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+      "score": 2.2,
+      "groups": [
+        "training-alignment",
+        "agent",
+        "ai-safety"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.38997",
+      "title": "When Tools Drift: Learning Self-Recovery in Multimodal Agents",
+      "score": 2.2,
+      "groups": [
+        "llm-inference",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    }
+  ],
+  "deep_analyzed": [
+    {
+      "id": "arXiv:2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "score": 0.0,
+      "groups": [],
+      "tier": null,
+      "selection_reason": {
+        "channel": "A2_heat",
+        "groups": [],
+        "score": 0.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      },
+      "grade_reason": null
+    }
+  ],
+  "new_graded": [],
+  "predictions_verified": [
+    {
+      "id": "p-62e80708a1c2",
+      "claim": "方向 cs.LG 在 2026-12-25 前新增论文 ≥ 3544 篇（最近 30 天观测 3221 篇）",
+      "status": "miss",
+      "due_at": "2026-12-25",
+      "observed": 3324,
+      "threshold": 3544
+    },
+    {
+      "id": "p-23862f9d0a4b",
+      "claim": "方向 cs.AI 在 2026-12-25 前新增论文 ≥ 2577 篇（最近 30 天观测 2342 篇）",
+      "status": "hit",
+      "due_at": "2026-12-25",
+      "observed": 2595,
+      "threshold": 2577
+    },
+    {
+      "id": "p-38509815f6b0",
+      "claim": "方向 cs.CL 在 2026-12-25 前新增论文 ≥ 1680 篇（最近 30 天观测 1527 篇）",
+      "status": "miss",
+      "due_at": "2026-12-25",
+      "observed": 1555,
+      "threshold": 1680
+    },
+    {
+      "id": "p-5ff7bfca49f9",
+      "claim": "方向 cs.CV 在 2026-12-25 前新增论文 ≥ 1065 篇（最近 30 天观测 968 篇）",
+      "status": "hit",
+      "due_at": "2026-12-25",
+      "observed": 1344,
+      "threshold": 1065
+    }
+  ],
+  "predictions_due": [],
+  "predictions_new": [],
+  "opinions_total": 0,
+  "runs": [
+    {
+      "run_id": "c3ccced7c29f",
+      "mode": "fast",
+      "source": null,
+      "fetched": 2086,
+      "new": 488,
+      "degraded": []
+    },
+    {
+      "run_id": "4a15d56a7e00",
+      "mode": "fast",
+      "source": null,
+      "fetched": 49,
+      "new": 0,
+      "degraded": []
+    }
+  ],
+  "degraded": {},
+  "cost_cny": 0.0943,
+  "cost_anomalies": []
+}
