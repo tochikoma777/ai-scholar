@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-26",
+  "schema_version": 1,
+  "total_papers": 25899,
+  "new_today": 404,
+  "watchlist_hits": [
+    {
+      "id": "arXiv:2612.41283",
+      "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+      "score": 3.2,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.41368",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.40067",
+      "title": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.39960",
+      "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
+      "score": 3.0,
+      "groups": [
+        "llm-inference",
+        "ai-infra",
+        "model-architecture"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.40869",
+      "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+      "score": 2.2,
+      "groups": [
+        "training-alignment",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.40796",
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "score": 2.2,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.40753",
+      "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+      "score": 2.2,
+      "groups": [
+        "training-alignment",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.40649",
+      "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+      "score": 2.2,
+      "groups": [
+        "llm-inference",
+        "training-alignment",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.40781",
+      "title": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+      "score": 2.2,
+      "groups": [
+        "model-architecture",
+        "agent",
+        "multimodal"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    },
+    {
+      "id": "arXiv:2612.41334",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "score": 2.0,
+      "groups": [
+        "training-alignment",
+        "agent"
+      ],
+      "tier": null,
+      "selection_reason": null,
+      "grade_reason": null
+    }
+  ],
+  "deep_analyzed": [
+    {
+      "id": "arXiv:1707.06347",
+      "title": "Proximal Policy Optimization Algorithms",
+      "score": 0.0,
+      "groups": [],
+      "tier": null,
+      "selection_reason": {
+        "channel": "B_tier1",
+        "groups": [],
+        "score": 0.0,
+        "tier": 1,
+        "model": "deepseek-flash",
+        "fulltext": false
+      },
+      "grade_reason": null
+    }
+  ],
+  "new_graded": [
+    {
+      "id": "arXiv:2610.28416",
+      "title": "Code2Video-Compass: A Comprehensive Benchmark for General-Purpose Code-Based Video Generation across T2V, I2V, and V2V",
+      "score": 0.0,
+      "groups": [],
+      "tier": 2,
+      "selection_reason": null,
+      "grade_reason": "被引 19 ≥ 3"
+    },
+    {
+      "id": "arXiv:2610.28489",
+      "title": "Asymmetric Looped Transformers: Fixed Global Representations for an Iterative Decoder",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 6 ≥ 3"
+    },
+    {
+      "id": "arXiv:2610.28405",
+      "title": "DIVE: Benchmarking Full-Duplex Interaction with Visual Engagement in Continuous Streams",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 7 ≥ 3"
+    },
+    {
+      "id": "arXiv:2612.39947",
+      "title": "Domain Robust, Fast, And Compact Neural Language Models",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 8 ≥ 3"
+    },
+    {
+      "id": "arXiv:2610.30293",
+      "title": "EgoHand: Monocular 3D Hand Reconstruction from Egocentric Video",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 7 ≥ 3"
+    },
+    {
+      "id": "arXiv:2610.28578",
+      "title": "Sage-A1.5: From Long-Horizon Execution to Scientific Exploration with Capability Composition",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 6 ≥ 3"
+    },
+    {
+      "id": "arXiv:2610.28585",
+      "title": "SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 10 ≥ 3"
+    }
+  ],
+  "predictions_verified": [
+    {
+      "id": "p-012acc97d61c",
+      "claim": "方法「benchmark」在 2026-12-26 前被 ≥ 263 篇新增论文提及（最近 90 天 219 篇）",
+      "status": "miss",
+      "due_at": "2026-12-26",
+      "observed": 97,
+      "threshold": 263
+    },
+    {
+      "id": "p-124f3dfa158c",
+      "claim": "方法「agent」在 2026-12-26 前被 ≥ 76 篇新增论文提及（最近 90 天 63 篇）",
+      "status": "hit",
+      "due_at": "2026-12-26",
+      "observed": 175,
+      "threshold": 76
+    }
+  ],
+  "predictions_due": [],
+  "predictions_new": [
+    {
+      "id": "p-ec8cc1569022",
+      "claim": "方向 cs.LG 在 2027-01-25 前新增论文 ≥ 3763 篇（最近 30 天观测 3420 篇）",
+      "status": "open",
+      "due_at": "2027-01-25",
+      "observed": null,
+      "threshold": 3763
+    },
+    {
+      "id": "p-e96e2f310fc3",
+      "claim": "方向 cs.AI 在 2027-01-25 前新增论文 ≥ 2982 篇（最近 30 天观测 2710 篇）",
+      "status": "open",
+      "due_at": "2027-01-25",
+      "observed": null,
+      "threshold": 2982
+    },
+    {
+      "id": "p-af81ebc0f217",
+      "claim": "方向 cs.CL 在 2027-01-25 前新增论文 ≥ 1780 篇（最近 30 天观测 1618 篇）",
+      "status": "open",
+      "due_at": "2027-01-25",
+      "observed": null,
+      "threshold": 1780
+    },
+    {
+      "id": "p-b912542488b2",
+      "claim": "方向 cs.CV 在 2027-01-25 前新增论文 ≥ 1501 篇（最近 30 天观测 1364 篇）",
+      "status": "open",
+      "due_at": "2027-01-25",
+      "observed": null,
+      "threshold": 1501
+    }
+  ],
+  "opinions_total": 0,
+  "runs": [
+    {
+      "run_id": "90dbfae2d46a",
+      "mode": "fast",
+      "source": null,
+      "fetched": 2220,
+      "new": 404,
+      "degraded": []
+    },
+    {
+      "run_id": "079c19ea6582",
+      "mode": "fast",
+      "source": null,
+      "fetched": 49,
+      "new": 0,
+      "degraded": []
+    }
+  ],
+  "degraded": {},
+  "cost_cny": 0.149,
+  "cost_anomalies": []
+}
