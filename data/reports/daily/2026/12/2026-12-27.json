@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-27",
+  "schema_version": 1,
+  "total_papers": 25899,
+  "new_today": 0,
+  "watchlist_hits": [],
+  "deep_analyzed": [],
+  "new_graded": [
+    {
+      "id": "arXiv:2610.28354",
+      "title": "S-Agent 2.0: Spatial Reasoning with a General Coding Agent",
+      "score": 0.0,
+      "groups": [],
+      "tier": 2,
+      "selection_reason": null,
+      "grade_reason": "被引 7 ≥ 3"
+    },
+    {
+      "id": "arXiv:2610.28455",
+      "title": "A Bochner Weitzenböck Decomposition for Cellular Sheaf Laplacians, Curvature and Neural Sheaf Diffusion",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 5 ≥ 3"
+    },
+    {
+      "id": "arXiv:2610.30280",
+      "title": "A Quadratic Lens on Muon's Polar Update: Benefits, Pitfalls, and the Role of Newton-Schulz",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 6 ≥ 3"
+    },
+    {
+      "id": "arXiv:2610.28457",
+      "title": "GPT-6-Astra Understands Touch and Outperform Vision--Tactile--Language--Action Models",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 5 ≥ 3"
+    },
+    {
+      "id": "arXiv:2610.28458",
+      "title": "LocaLeJEPA: Maximum Entropy Representations under Geometric Priors",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 5 ≥ 3"
+    },
+    {
+      "id": "arXiv:2610.28699",
+      "title": "Reinforcement learning for hardware acceleration and system-level optimization on FPGA and integrated-circuit platforms: A survey",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 5 ≥ 3"
+    },
+    {
+      "id": "arXiv:2610.30319",
+      "title": "TerraTransfer++: Demonstration-Free End-to-End Planner",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 4 ≥ 3"
+    },
+    {
+      "id": "arXiv:2612.40841",
+      "title": "When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging",
+      "score": 0.0,
+      "groups": [],
+      "tier": 3,
+      "selection_reason": null,
+      "grade_reason": "被引 6 ≥ 3"
+    }
+  ],
+  "predictions_verified": [],
+  "predictions_due": [],
+  "predictions_new": [
+    {
+      "id": "p-3341ec6c08a0",
+      "claim": "方法「benchmark」在 2027-01-26 前被 ≥ 348 篇新增论文提及（最近 90 天 290 篇）",
+      "status": "open",
+      "due_at": "2027-01-26",
+      "observed": null,
+      "threshold": 348
+    },
+    {
+      "id": "p-50a77e84093b",
+      "claim": "方法「agent」在 2027-01-26 前被 ≥ 144 篇新增论文提及（最近 90 天 120 篇）",
+      "status": "open",
+      "due_at": "2027-01-26",
+      "observed": null,
+      "threshold": 144
+    }
+  ],
+  "opinions_total": 0,
+  "runs": [
+    {
+      "run_id": "bfd0b305739b",
+      "mode": "fast",
+      "source": null,
+      "fetched": 1975,
+      "new": 0,
+      "degraded": [
+        "RuntimeError: arXiv HTTP 429（day=2026-12-27）（2026-12-27 · https://export.arxiv.org/api/query · read_timeout=60.0s）；RuntimeError: arXiv HTTP 429（day=2026-12-26）（2026-12-26 · https://export.arxiv.org/api/query · read_timeout=60.0s）"
+      ]
+    },
+    {
+      "run_id": "124b6b2ed0cc",
+      "mode": "fast",
+      "source": null,
+      "fetched": 49,
+      "new": 0,
+      "degraded": []
+    }
+  ],
+  "degraded": {
+    "arxiv_partial": "RuntimeError: arXiv HTTP 429（day=2026-12-27）（2026-12-27 · https://export.arxiv.org/api/query · read_timeout=60.0s）；RuntimeError: arXiv HTTP 429（day=2026-12-26）（2026-12-26 · https://export.arxiv.org/api/query · read_timeout=60.0s）"
+  },
+  "cost_cny": 0.1434,
+  "cost_anomalies": []
+}
