@@ -1,0 +1,213 @@
+{
+  "period": "week",
+  "slug": "weekly-2026-W52",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "days_covered": 6,
+  "days_expected": 7,
+  "missing_days": [
+    "2026-12-21"
+  ],
+  "new_papers": 2897,
+  "runs_total": 12,
+  "top_hits": [
+    {
+      "id": "arXiv:2612.29748",
+      "title": "MINT: Online Monitoring of Model Internals During Distributed LLM Training",
+      "days": 1,
+      "groups": [
+        "ai-infra",
+        "model-architecture",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.29854",
+      "title": "No Expert Left Behind: Calibrating MoE Quantization from the Router Itself",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.29963",
+      "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+      "days": 1,
+      "groups": [
+        "agent",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.30006",
+      "title": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
+      "days": 1,
+      "groups": [
+        "agent",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.30145",
+      "title": "NuFormer 2.0: The next generation of finance foundation models",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.30215",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "days": 1,
+      "groups": [
+        "agent",
+        "llm-inference",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.30271",
+      "title": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
+      "days": 1,
+      "groups": [
+        "agent",
+        "multimodal",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.30972",
+      "title": "ReFactor: Reflection-Augmented Agentic Video Generation",
+      "days": 1,
+      "groups": [
+        "agent",
+        "training-alignment"
+      ]
+    },
+    {
+      "id": "arXiv:2612.31103",
+      "title": "Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "model-architecture"
+      ]
+    },
+    {
+      "id": "arXiv:2612.31117",
+      "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+      "days": 1,
+      "groups": [
+        "llm-inference",
+        "model-architecture",
+        "training-alignment"
+      ]
+    }
+  ],
+  "graded_total": 16,
+  "graded_by_tier": {
+    "Tier 2": 2,
+    "Tier 3": 14
+  },
+  "deep_analyzed_total": 5,
+  "deep_analyses": [
+    {
+      "id": "arXiv:2612.30215",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "date": "2026-12-22",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "training-alignment",
+          "agent",
+          "multimodal"
+        ],
+        "score": 3.2,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2612.31735",
+      "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+      "date": "2026-12-23",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "model-architecture",
+          "agent",
+          "multimodal"
+        ],
+        "score": 3.2,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2612.21671",
+      "title": "M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models",
+      "date": "2026-12-24",
+      "reason": {
+        "channel": "A1_watchlist",
+        "groups": [
+          "llm-inference",
+          "model-architecture",
+          "training-alignment",
+          "multimodal"
+        ],
+        "score": 3.2,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "date": "2026-12-25",
+      "reason": {
+        "channel": "A2_heat",
+        "groups": [],
+        "score": 0.0,
+        "tier": null,
+        "model": "deepseek-flash",
+        "fulltext": true
+      }
+    },
+    {
+      "id": "arXiv:1707.06347",
+      "title": "Proximal Policy Optimization Algorithms",
+      "date": "2026-12-26",
+      "reason": {
+        "channel": "B_tier1",
+        "groups": [],
+        "score": 0.0,
+        "tier": 1,
+        "model": "deepseek-flash",
+        "fulltext": false
+      }
+    }
+  ],
+  "cost_total": 0.6877,
+  "cost_days": 6,
+  "cost_peak_day": "2026-12-26",
+  "cost_peak_cny": 0.149,
+  "anomaly_days": [],
+  "predictions_hit": 3,
+  "predictions_miss": 3,
+  "degraded_days": {
+    "arxiv_partial": 1
+  },
+  "notes": []
+}
